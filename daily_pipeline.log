@@ -1854,3 +1854,16 @@
 2026-12-20 08:39:26,461 [INFO] ==================================================
 2026-12-20 08:39:26,461 [INFO] DhawalKart Daily Pipeline Completed Successfully!
 2026-12-20 08:39:26,461 [INFO] ==================================================
+2026-12-21 09:29:13,982 [INFO] ==================================================
+2026-12-21 09:29:13,982 [INFO] Starting DhawalKart Daily Business Analyst Pipeline
+2026-12-21 09:29:13,982 [INFO] ==================================================
+2026-12-21 09:29:13,982 [INFO] Step 1: Generating/Verifying daily record for '2026-12-21' (Event: None)...
+2026-12-21 09:29:13,999 [INFO] Daily Data Ready: Traffic=6702, Revenue=₹94,682.50, Orders=169
+2026-12-21 09:29:13,999 [INFO] Step 2: Performing deterministic analysis and anomaly detection...
+2026-12-21 09:29:14,002 [INFO] Analysis Complete: 4 anomalies detected across 8 metrics.
+2026-12-21 09:29:14,002 [INFO] Step 3: Sending structured findings to LLM Business Analyst...
+2026-12-21 09:29:14,002 [INFO] LLM Analyst summary generated successfully.
+2026-12-21 09:29:14,002 [INFO] Step 4: Rendering HTML email report and attempting dispatch...
+2026-12-21 09:29:14,997 [INFO] ==================================================
+2026-12-21 09:29:14,997 [INFO] DhawalKart Daily Pipeline Completed Successfully!
+2026-12-21 09:29:14,997 [INFO] ==================================================
